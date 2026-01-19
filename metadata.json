@@ -1,0 +1,5 @@
+{
+  "name": "African Classroom Generator",
+  "description": "A 3D generative visualization of an African classroom environment using Gemini for spatial layout and React Three Fiber for rendering.",
+  "requestFramePermissions": []
+}
